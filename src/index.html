@@ -7,17 +7,54 @@
   <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <link rel="icon" href="./favicon.ico">
   <title>Other Corner Games</title>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Neonderthaw&display=swap" rel="stylesheet">
+  <meta name="description" content="Other Corner Games. News coming soon. Stay tuned.">
+  <meta name="theme-color" content="#060606">
+  <link rel="canonical" href="https://othercorner.games/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Other Corner Games">
+  <meta property="og:title" content="Other Corner Games">
+  <meta property="og:description" content="Other Corner Games. News coming soon. Stay tuned.">
+  <meta property="og:url" content="https://othercorner.games/">
+  <meta property="og:image" content="https://othercorner.games/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Other Corner Games neon sign over a pixel-art city at night">
+
+  <!-- Twitter card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Other Corner Games">
+  <meta name="twitter:description" content="Other Corner Games. News coming soon. Stay tuned.">
+  <meta name="twitter:image" content="https://othercorner.games/og-image.png">
+  <meta name="twitter:image:alt" content="Other Corner Games neon sign over a pixel-art city at night">
+
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Neonderthaw&display=swap">
   <link rel="stylesheet" href="./css/style.scss">
 </head>
 
 <body>
-  <div class="bgs" id="bg-keyframes"></div>
+  <div class="bgs" id="bg-keyframes" aria-hidden="true"></div>
   <h1 class="text-center neonize title">Other Corner Games</h1>
-  <div id="app" class="mt-5 bg-dark container rounded opacity-50">
-    <h5 class="text-info fw-bold">This here is gonna have some stuff and things, probably, maybe. Eventually.</h5>
-  </div>
-  <div class="circuit">
+  <main>
+    <!-- Invisible spacer: same box as the old placeholder bar, so the circuit art below stays exactly where it was. -->
+    <div class="mt-5 container news-spacer" aria-hidden="true">
+      <h5 class="fw-bold">Coming Soon</h5>
+    </div>
+    <section id="news" class="news" aria-labelledby="news-heading">
+      <div class="news-card">
+        <span class="news-corner news-corner-tl" aria-hidden="true"></span>
+        <span class="news-corner news-corner-tr" aria-hidden="true"></span>
+        <span class="news-corner news-corner-bl" aria-hidden="true"></span>
+        <span class="news-corner news-corner-br" aria-hidden="true"></span>
+        <p class="news-label"><span class="news-dot" aria-hidden="true"></span>Incoming transmission</p>
+        <h2 id="news-heading" class="news-title neonize" data-text="News">News</h2>
+        <p class="news-status">Coming Soon<span class="news-ellipsis" aria-hidden="true"><span>.</span><span>.</span><span>.</span></span></p>
+        <p class="news-stay"><span class="news-type">Stay Tuned</span><span class="news-caret" aria-hidden="true"></span></p>
+      </div>
+    </section>
+  </main>
+  <div class="circuit" aria-hidden="true">
     <svg
       width="35em"
       height="35em"
@@ -25,6 +62,7 @@
       version="1.1"
       xmlns="http://www.w3.org/2000/svg"
       xmlns:xlink="http://www.w3.org/1999/xlink"
+      focusable="false"
     >
       <g
         id="paths"
@@ -157,6 +195,9 @@
       </g>
     </svg>
   </div>
+  <footer class="site-footer">
+    <small>&copy; <span id="year">2026</span> Other Corner Games</small>
+  </footer>
   <script type="module" src="app.js"></script>
 </body>
 
